@@ -1,0 +1,10 @@
+@charset "UTF-8";
+div {
+    line-height: 0.5em;
+    font-size:5em
+}
+.smp1 {color: red;}
+.smp2 {color: blue;}
+.smp3 {color: green;}
+.smp4 {color: yellow;}
+.smp5 {color: orange;}

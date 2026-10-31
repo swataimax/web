@@ -1,0 +1,17 @@
+@charset "UTF-8";
+.smp1::before {
+    content: "<";  /* 先頭に「<」を付与する */
+}
+.smp1::after {
+    content: ">"; /* 末尾に「<」を付与する */
+}
+.smp2 { /* spanタグの文字を装飾する */
+    font-size: xx-large;
+    font-weight: bold;
+    color: blue;
+}
+.smp3::first-letter { /* 先頭1文字を装飾する */  
+    font-size: xx-large;
+    font-weight: bold;
+    color: red;
+}

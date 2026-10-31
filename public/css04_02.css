@@ -1,0 +1,17 @@
+@charset "UTF-8";
+.sample1 {
+    text-align: left;
+}
+.sample2 {
+    text-align: center;
+    letter-spacing: 10px;
+}
+.sample3 {
+    text-align: right;
+}
+.sample4 {
+    vertical-align: super;
+}
+.sample5 {
+    vertical-align: sub;
+}

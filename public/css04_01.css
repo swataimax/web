@@ -1,0 +1,15 @@
+@charset "UTF-8";
+.sample1 {
+    color: green;
+    text-decoration: line-through;
+}
+.sample2 {
+    color: darkorchid;
+    text-decoration: underline overline;
+}
+.sample3 {
+    font-size: 16px;
+    line-height: 3;
+    width: 400px;
+    background-color: lightcyan;
+}

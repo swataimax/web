@@ -1,0 +1,23 @@
+@charset "UTF-8";
+div {
+    width: 50%;
+    
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.smp1 {
+    background-color: lavenderblush;
+}
+.smp2 {
+    background-color: lightcyan;
+    height: 60px;
+}
+.smp3 {
+    background-color: lavenderblush;
+/*	margin-top: 20px;*/
+    margin-left: 0px;
+}
+.smp4 {
+    background-color: lavenderblush;
+    height: 100px;
+}

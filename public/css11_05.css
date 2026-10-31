@@ -1,0 +1,23 @@
+@charset "UTF-8";
+img {
+    margin: 15px;
+    width: 120px;
+    height: 120px;
+}
+.left {
+    float: left;
+}
+.right {
+    float: right;
+}
+p {
+    font-size: 20px;
+    line-height: 150%;
+}
+hr {
+    clear: both;
+}
+.cl {
+    clear: both;
+}
+

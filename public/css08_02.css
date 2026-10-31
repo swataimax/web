@@ -1,0 +1,17 @@
+@charset "UTF-8";
+body {
+    background-repeat: repeat-y;
+    background-image: url(img/catA.png);
+    background-size: 150px 180px;
+    background-color: #d6ffff;
+}
+h1 { background-color: #ffffff; }
+p {
+    background-image: url(img/dogA.png);
+    background-size: 20%;
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+    background-color: #ffffff90;
+    border:solid red;
+    height: 250px;
+}

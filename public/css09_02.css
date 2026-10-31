@@ -1,0 +1,20 @@
+@charset "UTF-8";
+div {
+    width: 400px;
+    background-color: lightgoldenrodyellow;
+    margin-top: 20px;
+    margin-left: 10px;
+    border: 1px solid black;
+}
+.smp1 {
+    padding-top: 20px;
+    padding-left: 30px;
+    padding-bottom: 40px;
+    padding-right: 50px;
+}
+.smp2 {
+    padding-top: 5%;
+    padding-left: 10%;
+    padding-bottom: 5%;
+    padding-right: 10%;
+}

@@ -1,0 +1,16 @@
+@charset "UTF-8";
+table, th, td { /* ボーダーを引くにはこの設定が必要 */
+    border: solid black 1px;
+}
+.smp1 {
+    border-collapse: collapse;
+}
+.smp2 {
+    border-collapse: separate;
+}
+.cap1 {
+    caption-side: top;
+}
+.cap2 {
+    caption-side: bottom;
+}

@@ -1,0 +1,18 @@
+@charset "UTF-8";
+a:link { /* リンククリック前 */
+    color: green;
+    font-size: large;
+}
+a:visited { /* リンククリック後 */
+    color: orangered;
+    font-size: x-large;
+    font-weight: bold;
+}
+.smp1:hover { /* マウスカーソルを乗せたとき */
+    background-color: blue;
+    color: white;
+}
+li:nth-child(even) { /* 偶数行 */
+    color: red;
+    font-weight: bold;
+}

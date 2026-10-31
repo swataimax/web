@@ -1,0 +1,17 @@
+@charset "UTF-8";
+body {
+    background-image: url(img/dogA.png);
+    background-attachment: fixed;
+}
+h1 {
+    background-color: paleturquoise;
+}
+div {
+    background-image: url(img/plaid-pattern.png);
+    width: 400px;
+    line-height: 2em;
+    padding: 20px;
+}
+span {
+    background-color: lightpink;
+}

@@ -1,0 +1,21 @@
+@charset "UTF-8";
+.smp1 {
+    font-family: 'ＭＳ　Ｐゴシック', sans-serif;
+    font-style: oblique;
+    font-size: 1.5em;
+}
+.smp2 {
+    font-family: 'ＭＳ　Ｐゴシック', sans-serif;
+    font-style: oblique;
+    font-size: 150%;
+}
+.smp3 {
+    font-family: '游ゴシック', sans-serif;
+    font-style: italic;
+    font-weight: 900;
+    font-size: xx-large;
+}
+.smp4 {
+    font-family: '游明朝', serif;
+    font-size: 200%;
+}

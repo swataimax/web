@@ -1,0 +1,20 @@
+@charset "UTF-8";
+div {
+    border: dotted black medium;
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    float: left;
+}
+img {
+    width: 200px;
+}
+.smp1 {
+    overflow: hidden;
+}
+.smp2 {
+    overflow: scroll;
+}
+.smp3 {
+    overflow: visible;
+}

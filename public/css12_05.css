@@ -1,0 +1,17 @@
+@charset "UTF-8";
+table, th, td { /* ボーダーを引くにはこの設定が必要 */
+    border: solid black 1px;
+}
+td {
+    vertical-align: middle;
+    font-size: 120%;
+    text-align: center;
+}
+.smp1 {
+    width: 200px;
+    table-layout: auto;
+}
+.smp2 {
+    width: 200px;
+    table-layout: fixed;
+}

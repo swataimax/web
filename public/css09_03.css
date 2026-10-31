@@ -1,0 +1,45 @@
+@charset "UTF-8";
+div {
+    width: 400px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+.smp1 {
+    /* 上枠線 */
+    border-top-color: red;
+    border-top-width: thick;
+    border-top-style: dotted;
+
+    /* 右枠線 */
+    border-right-color: blue;
+    border-right-width: 20px;
+    border-right-style: dashed;
+
+    /* 下枠線 */
+    border-bottom-color: green;
+    border-bottom-width: thin;
+    border-bottom-style: solid;
+
+    /* 左枠線 */
+    border-left-color: orange;
+    border-left-width: 7px;
+    border-left-style: double;
+
+    height: 100px;
+    padding-top: 20px;
+    padding-left: 30px;
+    padding-bottom: 20px;
+    padding-right: 30px;
+}
+.smp2 {
+    /* 下枠線 */
+    border-bottom-color: cornflowerblue;
+    border-bottom-width: 3px;
+    border-bottom-style: solid;
+
+    /* 左枠線 */
+    border-left-color: cornflowerblue;
+    border-left-width: 20px;
+    border-left-style: solid;
+}
+

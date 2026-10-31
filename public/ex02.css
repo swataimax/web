@@ -1,0 +1,24 @@
+@charset "UTF-8";
+img {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+}
+.flex {
+    display: flex;
+}
+.smp1 {
+    object-fit: fill;
+}
+.smp2 {
+    object-fit: contain;
+}
+.smp3 {
+    object-fit: cover;
+}
+.smp4 {
+    object-fit: none;
+}
+.smp5 {
+    object-fit: scale-down;
+}

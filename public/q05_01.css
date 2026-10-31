@@ -1,0 +1,17 @@
+@charset "UTF-8";
+.smp1 {
+    font-family: 'ＭＳ　Ｐ明朝', serif;
+    font-weight: 900;
+    font-size: 3em;
+    font-style: italic;
+    color: red;
+}
+.smp2 {
+    font-family: 'ＭＳ　Ｐゴシック', sans-serif;
+    font-weight: lighter;
+    color: green;
+}
+.smp3 {
+    font-family: '游ゴシック', serif;
+    font-size: 20px;
+}

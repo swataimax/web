@@ -1,0 +1,14 @@
+@charset "UTF-8";
+.sample1 {
+    white-space: pre;
+}
+.sample2 {
+    white-space: normal;
+    width: 300px;
+    background-color: palegreen;
+}
+.sample3 {
+    white-space: nowrap;
+    width: 300px;
+    background-color: palegreen;
+}

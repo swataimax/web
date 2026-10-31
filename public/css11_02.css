@@ -1,0 +1,34 @@
+@charset "UTF-8";
+body {
+    margin: 0px;
+}
+div {
+    width: 200px;
+    height: 100px;
+}
+.smp1 {/* ピンクのボックス */
+    position: static;
+    top: 200px;    /* この設定は無視される */
+    left: 200px;    /* この設定は無視される */
+    background-color: lightpink;
+}
+.smp2 { /* オレンジのボックス */
+    position: relative; /* 相対配置 */
+    top: 200px;
+    left: 200px;
+    background-color: orange;
+}
+.smp3 { /* 黄色のボックス */
+    position: absolute; /* 絶対配置 */
+    top: 200px;
+    left: 200px;
+    background-color: yellow;
+}
+.smp4 { /* 水色のボックス */
+    position: fixed; /* 絶対配置(位置固定) */
+    bottom: 0px;
+    right: 0px;
+    background-color: cyan;
+}
+
+

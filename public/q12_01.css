@@ -1,0 +1,20 @@
+@charset "UTF-8";
+table, th, td { 
+    border: solid black 1px;
+}
+table {
+    border-collapse: collapse;
+}
+.right {
+    text-align: right;
+}
+.smp1 {
+    background-color: #4169e1;
+    color: #ffffff;
+}
+.smp2 {
+    background-color: #ffff99;
+}
+.smp3 {
+    background-color: #ffbf80;
+}

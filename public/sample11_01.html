@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>11_01</title>
+<link rel="stylesheet" type="text/css" href="css11_01.css">
+</head>
+<body>
+    <div class="font">画像の表示・非表示確認</div>
+      <p>画像をすべて表示</p>
+       画像<img src="img/catB.png">を表示
+       画像<img src="img/catB.png">を非表示(visibilty:hidden)
+       画像<img src="img/catB.png">を非表示(display:none)
+    <hr>
+    <p>画像を一部非表示</p>
+       画像<img src="img/catB.png">を表示
+       画像<img src="img/catB.png" class="smp1">を非表示(visibilty:hidden)
+       画像<img src="img/catB.png" class="smp2">を非表示(display:none)
+    <hr>
+    <div class="font">改行される・されない確認</div>
+    <p>divタグが改行なしで表示される(diplay:inlineあり)</p>
+    <div class="back">
+        <div class="smp11">あいうえお</div>かきくけこ
+    </div>
+    <br>
+    <p>divタグが改行ありで表示される(diplay:inlineなし)</p>
+    <div class="back">
+        <div>あいうえお</div>かきくけこ
+    </div>
+    <hr>
+    <p>spanタグが改行ありで表示される(display:blockあり)</p>
+    <div class="back">
+        <span class="smp12">あいうえお</span>かきくけこ
+    </div>
+    <br>
+    <p>spanタグが改行なしで表示される(display:blockなし)</p>
+    <div class="back">
+        <span>あいうえお</span>かきくけこ
+    </div>
+</body>
+</html>
